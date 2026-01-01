@@ -1,6 +1,10 @@
 # TP 29 : RabbitMQ (Management) avec Docker + Exchange/Queue/Binding + Publish/Consume
 
 Ce projet complète le TP 29 en fournissant le code Python pour interagir avec RabbitMQ.
+<img width="472" height="232" alt="image" src="https://github.com/user-attachments/assets/81c7f22f-257f-4ba3-ad4c-02b9e1e46ce3" />
+<img width="1330" height="505" alt="image" src="https://github.com/user-attachments/assets/48f40631-0437-4369-aef9-bb0b4cbec5d7" />
+<img width="707" height="272" alt="image" src="https://github.com/user-attachments/assets/4924f710-853c-45f4-b5a3-88f4fff31b88" />
+
 
 ## Prérequis
 
